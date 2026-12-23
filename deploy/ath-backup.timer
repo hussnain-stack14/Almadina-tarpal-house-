@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Almadina recovery point
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 UTC
+Persistent=true
+Unit=ath-backup.service
+
+[Install]
+WantedBy=timers.target

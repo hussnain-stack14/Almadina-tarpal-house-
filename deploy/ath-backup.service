@@ -1,0 +1,21 @@
+[Unit]
+AssertPathIsMountPoint=/mnt/ath-archive
+OnFailure=ath-alert@backup_failed.service
+Description=Encrypted Almadina snapshot
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ath-backup
+WorkingDirectory=/srv/ath/backend
+EnvironmentFile=/etc/ath/backup.env
+ExecStart=/usr/bin/node src/recovery.js backup
+Environment=NODE_ENV=production
+Environment=BACKUP_MIRROR_DIR=/mnt/ath-archive
+Environment=ATH_RETENTION=enabled
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/backups/ath /mnt/ath-archive

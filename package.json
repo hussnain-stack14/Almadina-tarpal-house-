@@ -1,0 +1,8 @@
+{
+  "name": "almadina-local",
+  "private": true,
+  "scripts": {
+    "dev": "node backend/local.mjs",
+    "scan:secrets": "node scripts/check-secrets.mjs"
+  }
+}

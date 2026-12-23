@@ -1,0 +1,11 @@
+[Unit]
+Description=Almadina probe
+[Service]
+Type=oneshot
+User=ath-monitor
+WorkingDirectory=/srv/ath/backend
+EnvironmentFile=/etc/ath/monitor.env
+ExecStart=/usr/bin/node src/monitor.js probe
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict

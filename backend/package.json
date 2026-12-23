@@ -1,0 +1,44 @@
+{
+  "name": "ath-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preflight": "node src/production.js",
+    "dev": "node local.mjs --backend-only",
+    "backup": "node src/recovery.js backup",
+    "restore:isolated": "node src/recovery.js restore",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "seed": "node --env-file-if-exists=.env src/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "pdfkit": "^0.21.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "pdfjs-dist": "^6.5.438",
+    "prettier": "^3.10.3",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "exceljs": {
+      "unzipper": "0.12.5",
+      "uuid": "11.1.1"
+    }
+  }
+}

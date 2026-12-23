@@ -1,0 +1,1 @@
+One /admin workspace with shared navigation and role checks. Replace long default forms with searchable tables and dialogs. Preserve existing posting routes and add atomic multi-line sales and payment allocation. Separate reporting from daily actions. Improve public navigation and test in isolated Chrome and MongoDB environments.

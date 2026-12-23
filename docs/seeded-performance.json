@@ -1,0 +1,70 @@
+{
+  "/": [
+    {
+      "readyMs": 220,
+      "imageBytes": 70500,
+      "jsBytes": 174437,
+      "requests": 2
+    },
+    {
+      "readyMs": 150,
+      "imageBytes": 70500,
+      "jsBytes": 174437,
+      "requests": 2
+    },
+    {
+      "readyMs": 117,
+      "imageBytes": 70500,
+      "jsBytes": 174437,
+      "requests": 2
+    }
+  ],
+  "/admin": [
+    {
+      "readyMs": 206,
+      "imageBytes": 0,
+      "jsBytes": 229528,
+      "requests": 4
+    },
+    {
+      "readyMs": 184,
+      "imageBytes": 0,
+      "jsBytes": 229528,
+      "requests": 4
+    },
+    {
+      "readyMs": 183,
+      "imageBytes": 0,
+      "jsBytes": 229528,
+      "requests": 4
+    }
+  ],
+  "public/products": [
+    18,
+    12,
+    12,
+    12,
+    10
+  ],
+  "dashboard": [
+    27,
+    26,
+    23,
+    26,
+    30
+  ],
+  "reports": [
+    14,
+    13,
+    14,
+    17,
+    16
+  ],
+  "inventory": [
+    15,
+    13,
+    12,
+    13,
+    13
+  ]
+}

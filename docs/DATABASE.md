@@ -1,0 +1,3 @@
+Users with unique normalized emails and revocable sessions. Catalog SKUs identify individual variations. Parties have stable identifiers. Immutable vouchers store dated journal lines, stock changes and allocation references. Unique request identifiers prevent replay.
+
+Movement is the stock history. Stock is the unique materialized balance by product and warehouse. Voucher embeds its balanced journal lines, identifies the actor and holds a unique client key. Due and Job maintain settlement and custody state in the same MongoDB transaction. Audit creation failure aborts financial posting. Account balances derive from Voucher lines. Order records snapshot public prices and delivery charges. They have no posting effect.

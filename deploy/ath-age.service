@@ -1,0 +1,12 @@
+[Unit]
+Description=Almadina age
+[Service]
+Environment=BACKUP_MIRROR_DIR=/mnt/ath-archive
+Type=oneshot
+User=ath-backup
+WorkingDirectory=/srv/ath/backend
+EnvironmentFile=/etc/ath/monitor.env
+ExecStart=/usr/bin/node src/monitor.js age
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict

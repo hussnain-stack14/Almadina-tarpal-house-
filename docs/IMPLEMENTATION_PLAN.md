@@ -1,0 +1,1 @@
+Follow section 31 of REQUIREMENTS in sequence. Validate each milestone with targeted tests, lint and builds. Use disposable MongoDB replica set for integration tests. Verify browser workflows and screenshots last.

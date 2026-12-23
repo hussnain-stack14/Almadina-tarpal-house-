@@ -1,0 +1,8 @@
+[Unit]
+Description=Periodic Almadina age
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1h
+Unit=ath-age.service
+[Install]
+WantedBy=timers.target

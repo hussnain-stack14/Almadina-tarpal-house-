@@ -1,0 +1,876 @@
+{
+  "/": [
+    {
+      "readyMs": 425,
+      "imageBytes": 70500,
+      "jsBytes": 212088,
+      "timing": [
+        [
+          "/_next/image",
+          32,
+          267
+        ],
+        [
+          "/api/v1/public/settings",
+          150,
+          68
+        ],
+        [
+          "/api/v1/public/products",
+          152,
+          82
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 463,
+      "imageBytes": 70500,
+      "jsBytes": 174503,
+      "timing": [
+        [
+          "/_next/image",
+          68,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          247,
+          35
+        ],
+        [
+          "/api/v1/public/products",
+          249,
+          97
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 468,
+      "imageBytes": 70500,
+      "jsBytes": 211610,
+      "timing": [
+        [
+          "/_next/image",
+          101,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          268,
+          91
+        ],
+        [
+          "/api/v1/public/products",
+          272,
+          101
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 236,
+      "imageBytes": 70500,
+      "jsBytes": 212088,
+      "timing": [
+        [
+          "/_next/image",
+          38,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          158,
+          17
+        ],
+        [
+          "/api/v1/public/products",
+          165,
+          32
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 409,
+      "imageBytes": 70500,
+      "jsBytes": 212323,
+      "timing": [
+        [
+          "/_next/image",
+          31,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          205,
+          83
+        ],
+        [
+          "/api/v1/public/products",
+          208,
+          91
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 362,
+      "imageBytes": 70500,
+      "jsBytes": 212088,
+      "timing": [
+        [
+          "/_next/image",
+          26,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          183,
+          21
+        ],
+        [
+          "/api/v1/public/products",
+          187,
+          63
+        ]
+      ],
+      "requests": 2
+    },
+    {
+      "readyMs": 328,
+      "imageBytes": 70500,
+      "jsBytes": 211610,
+      "timing": [
+        [
+          "/_next/image",
+          33,
+          0
+        ],
+        [
+          "/api/v1/public/settings",
+          179,
+          24
+        ],
+        [
+          "/api/v1/public/products",
+          181,
+          47
+        ]
+      ],
+      "requests": 2
+    }
+  ],
+  "/admin": [
+    {
+      "readyMs": 612,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          61,
+          12
+        ],
+        [
+          "/api/v1/public/settings",
+          87,
+          7
+        ],
+        [
+          "/api/v1/settings",
+          88,
+          20
+        ],
+        [
+          "/api/v1/dashboard",
+          89,
+          55
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 480,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          35,
+          8
+        ],
+        [
+          "/api/v1/public/settings",
+          57,
+          10
+        ],
+        [
+          "/api/v1/settings",
+          57,
+          15
+        ],
+        [
+          "/api/v1/dashboard",
+          58,
+          43
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 513,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          48,
+          9
+        ],
+        [
+          "/api/v1/public/settings",
+          67,
+          11
+        ],
+        [
+          "/api/v1/settings",
+          68,
+          16
+        ],
+        [
+          "/api/v1/dashboard",
+          69,
+          48
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 580,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          46,
+          13
+        ],
+        [
+          "/api/v1/public/settings",
+          73,
+          9
+        ],
+        [
+          "/api/v1/settings",
+          73,
+          17
+        ],
+        [
+          "/api/v1/dashboard",
+          74,
+          45
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 615,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          71,
+          16
+        ],
+        [
+          "/api/v1/public/settings",
+          116,
+          11
+        ],
+        [
+          "/api/v1/settings",
+          117,
+          25
+        ],
+        [
+          "/api/v1/dashboard",
+          119,
+          51
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 680,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          68,
+          10
+        ],
+        [
+          "/api/v1/public/settings",
+          107,
+          14
+        ],
+        [
+          "/api/v1/settings",
+          110,
+          20
+        ],
+        [
+          "/api/v1/dashboard",
+          113,
+          52
+        ]
+      ],
+      "requests": 4
+    },
+    {
+      "readyMs": 615,
+      "imageBytes": 0,
+      "jsBytes": 364639,
+      "timing": [
+        [
+          "/api/v1/auth/me",
+          57,
+          13
+        ],
+        [
+          "/api/v1/public/settings",
+          97,
+          16
+        ],
+        [
+          "/api/v1/settings",
+          99,
+          43
+        ],
+        [
+          "/api/v1/dashboard",
+          100,
+          72
+        ]
+      ],
+      "requests": 4
+    }
+  ],
+  "public/products": [
+    63,
+    13,
+    9,
+    11,
+    9
+  ],
+  "dashboard": [
+    29,
+    32,
+    33,
+    37,
+    39
+  ],
+  "reports": [
+    19,
+    21,
+    19,
+    21,
+    18
+  ],
+  "inventory": [
+    26,
+    30,
+    27,
+    26,
+    31
+  ],
+  "load": {
+    "elapsed": 1254,
+    "samples": [
+      {
+        "endpoint": "public/products",
+        "ms": 36
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 50
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 56
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 81
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 79
+      },
+      {
+        "endpoint": "reports",
+        "ms": 105
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 113
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 78
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 140
+      },
+      {
+        "endpoint": "reports",
+        "ms": 110
+      },
+      {
+        "endpoint": "reports",
+        "ms": 145
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 152
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 158
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 124
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 179
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 60
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 147
+      },
+      {
+        "endpoint": "reports",
+        "ms": 119
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 162
+      },
+      {
+        "endpoint": "reports",
+        "ms": 123
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 160
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 87
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 118
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 102
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 137
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 144
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 139
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 108
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 66
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 112
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 57
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 68
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 130
+      },
+      {
+        "endpoint": "reports",
+        "ms": 101
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 130
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 86
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 124
+      },
+      {
+        "endpoint": "reports",
+        "ms": 113
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 164
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 59
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 92
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 140
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 130
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 92
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 134
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 137
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 95
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 141
+      },
+      {
+        "endpoint": "reports",
+        "ms": 136
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 157
+      },
+      {
+        "endpoint": "reports",
+        "ms": 123
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 141
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 203
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 180
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 93
+      },
+      {
+        "endpoint": "reports",
+        "ms": 132
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 167
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 188
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 174
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 190
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 157
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 160
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 117
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 190
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 91
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 104
+      },
+      {
+        "endpoint": "reports",
+        "ms": 166
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 83
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 164
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 101
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 175
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 150
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 150
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 64
+      },
+      {
+        "endpoint": "reports",
+        "ms": 114
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 79
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 138
+      },
+      {
+        "endpoint": "reports",
+        "ms": 116
+      },
+      {
+        "endpoint": "reports",
+        "ms": 120
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 92
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 133
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 137
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 110
+      },
+      {
+        "endpoint": "reports",
+        "ms": 153
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 156
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 144
+      },
+      {
+        "endpoint": "reports",
+        "ms": 125
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 151
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 107
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 150
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 144
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 143
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 150
+      },
+      {
+        "endpoint": "reports",
+        "ms": 131
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 94
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 69
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 156
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 69
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 170
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 158
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 101
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 99
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 160
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 139
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 105
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 64
+      },
+      {
+        "endpoint": "reports",
+        "ms": 132
+      },
+      {
+        "endpoint": "reports",
+        "ms": 116
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 160
+      },
+      {
+        "endpoint": "auth/me",
+        "ms": 60
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 152
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 89
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 178
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 101
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 86
+      },
+      {
+        "endpoint": "reports",
+        "ms": 72
+      },
+      {
+        "endpoint": "public/products",
+        "ms": 28
+      },
+      {
+        "endpoint": "inventory",
+        "ms": 52
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 91
+      },
+      {
+        "endpoint": "dashboard",
+        "ms": 90
+      }
+    ]
+  }
+}

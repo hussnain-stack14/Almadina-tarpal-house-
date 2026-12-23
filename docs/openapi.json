@@ -1,0 +1,1267 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Almadina Tarpal House",
+    "version": "1.0.0",
+    "description": "Route inventory. Mutations require an Origin matching ORIGIN. Use JSON bodies and integer paisa. See backend/tests/api.test.js for payload examples."
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "session": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "access"
+      }
+    }
+  },
+  "security": [
+    {
+      "session": []
+    }
+  ],
+  "paths": {
+    "/auth/me": {
+      "get": {
+        "summary": "GET auth/me",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/users": {
+      "get": {
+        "summary": "GET users",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/audit-logs": {
+      "get": {
+        "summary": "GET audit-logs",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/categories": {
+      "get": {
+        "summary": "GET categories",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST categories",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/products": {
+      "get": {
+        "summary": "GET products",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST products",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/warehouses": {
+      "get": {
+        "summary": "GET warehouses",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST warehouses",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/suppliers": {
+      "get": {
+        "summary": "GET suppliers",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST suppliers",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/customers": {
+      "get": {
+        "summary": "GET customers",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST customers",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/units": {
+      "get": {
+        "summary": "GET units",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/inventory": {
+      "get": {
+        "summary": "GET inventory",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/stock-movements": {
+      "get": {
+        "summary": "GET stock-movements",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/public/products": {
+      "get": {
+        "summary": "GET public/products",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        },
+        "security": []
+      }
+    },
+    "/purchases": {
+      "get": {
+        "summary": "GET purchases",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST purchases",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/sales": {
+      "get": {
+        "summary": "GET sales",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST sales",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/sales/{id}/pdf": {
+      "get": {
+        "summary": "GET sales/{id}/pdf",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "paper",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "a4",
+                "80mm"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/reports": {
+      "get": {
+        "summary": "GET reports",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/reports/{format}": {
+      "get": {
+        "summary": "GET reports/{format}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "format",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/cashbook": {
+      "get": {
+        "summary": "GET cashbook",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/dashboard": {
+      "get": {
+        "summary": "GET dashboard",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/job-work": {
+      "get": {
+        "summary": "GET job-work",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST job-work",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/quotations": {
+      "get": {
+        "summary": "GET quotations",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/public/settings": {
+      "get": {
+        "summary": "GET public/settings",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        },
+        "security": []
+      }
+    },
+    "/orders": {
+      "get": {
+        "summary": "GET orders",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "post": {
+        "summary": "POST orders",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/admin/orders": {
+      "get": {
+        "summary": "GET admin/orders",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "summary": "POST auth/login",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "summary": "POST auth/register",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/logout": {
+      "post": {
+        "summary": "POST auth/logout",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/auth/refresh": {
+      "post": {
+        "summary": "POST auth/refresh",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/auth/password": {
+      "post": {
+        "summary": "POST auth/password",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/stock-adjustments": {
+      "post": {
+        "summary": "POST stock-adjustments",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/payments": {
+      "post": {
+        "summary": "POST payments",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/collections": {
+      "post": {
+        "summary": "POST collections",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/sale-returns": {
+      "post": {
+        "summary": "POST sale-returns",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/purchase-returns": {
+      "post": {
+        "summary": "POST purchase-returns",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/expenses": {
+      "post": {
+        "summary": "POST expenses",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "get": {
+        "summary": "GET expenses",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/transfers": {
+      "post": {
+        "summary": "POST transfers",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/job-work/receive": {
+      "post": {
+        "summary": "POST job-work/receive",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/quotations/price": {
+      "post": {
+        "summary": "POST quotations/price",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/public/quotations": {
+      "post": {
+        "summary": "POST public/quotations",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        },
+        "security": []
+      }
+    },
+    "/orders/{id}/cancel": {
+      "post": {
+        "summary": "POST orders/{id}/cancel",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/categories/{id}": {
+      "put": {
+        "summary": "PUT categories/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE categories/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/products/{id}": {
+      "put": {
+        "summary": "PUT products/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE products/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/warehouses/{id}": {
+      "put": {
+        "summary": "PUT warehouses/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE warehouses/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/suppliers/{id}": {
+      "put": {
+        "summary": "PUT suppliers/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE suppliers/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/customers/{id}": {
+      "put": {
+        "summary": "PUT customers/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      },
+      "delete": {
+        "summary": "DELETE customers/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/settings": {
+      "put": {
+        "summary": "PUT settings",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/users/{id}": {
+      "patch": {
+        "summary": "PATCH users/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/quotations/{id}": {
+      "patch": {
+        "summary": "PATCH quotations/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/admin/orders/{id}": {
+      "patch": {
+        "summary": "PATCH admin/orders/{id}",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/sales/basket": {
+      "post": {
+        "summary": "POST sales/basket",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/collections/allocate": {
+      "post": {
+        "summary": "POST collections/allocate",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/payments/allocate": {
+      "post": {
+        "summary": "POST payments/allocate",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/customers/ledger": {
+      "get": {
+        "summary": "GET customers/ledger",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/suppliers/ledger": {
+      "get": {
+        "summary": "GET suppliers/ledger",
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/opening-cash": {
+      "post": {
+        "summary": "Set opening cash once",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/job-work/charges": {
+      "post": {
+        "summary": "Expense a processing service against a job",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/job-work/payments": {
+      "post": {
+        "summary": "Settle an outstanding processing charge",
+        "parameters": [],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/exports/{kind}/{format}": {
+      "get": {
+        "summary": "Download report or party statement",
+        "parameters": [
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "sales",
+                "purchases",
+                "customers",
+                "suppliers",
+                "inventory",
+                "cashbook",
+                "expenses",
+                "profit"
+              ]
+            }
+          },
+          {
+            "name": "format",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "pdf",
+                "xlsx"
+              ]
+            }
+          },
+          {
+            "name": "party",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          }
+        ],
+        "description": "Party ID required for customer and supplier statements. Inventory is current only. Dates are inclusive in Karachi.",
+        "responses": {
+          "200": {
+            "description": "PDF or XLSX attachment"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    },
+    "/receipts/{id}/pdf": {
+      "get": {
+        "summary": "Customer receipt or supplier payment voucher",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "paper",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "a4",
+                "80mm"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "2XX": {
+            "description": "Success"
+          },
+          "4XX": {
+            "description": "Request rejected"
+          }
+        }
+      }
+    }
+  }
+}

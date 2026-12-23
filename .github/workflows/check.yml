@@ -1,0 +1,25 @@
+name: Application checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      MONGOMS_VERSION: 7.0.14
+      CHROME_CHANNEL: chromium
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/check-secrets.mjs --require-history
+      - run: npm ci && npm audit --omit=dev --audit-level=high && npm run lint && npm test
+        working-directory: backend
+      - run: npm ci && npm audit --omit=dev --audit-level=high && npm run lint && npm run build && npm run build:qa
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium && npx playwright test -c playwright.audit.mjs && npx playwright test
+        working-directory: frontend

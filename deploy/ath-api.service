@@ -1,0 +1,30 @@
+[Unit]
+Description=Almadina api
+After=network-online.target
+Wants=network-online.target
+OnFailure=ath-alert@api_failed.service
+StartLimitIntervalSec=180
+StartLimitBurst=5
+
+[Service]
+User=ath-api
+WorkingDirectory=/srv/ath/backend
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/ath/api.env
+ExecStartPre=/usr/bin/node src/production.js
+ExecStart=/usr/bin/node src/server.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=35
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+Store integer paisa. Post equal debits and credits in a single transaction. Purchases capitalize inventory. Sales recognize revenue and weighted average cost. Collections settle debt only. Reverse original cost on sales returns. Purchase returns relieve average stock value with any difference posted to variance. Never mutate posted journals.
+
+Opening quantities credit Opening equity on the first balance at that location. Subsequent increases credit Stock variance. Negative count adjustments debit Stock variance. Purchase invoices debit Inventory and credit Payables. Sales debit Receivables and credit Sales with a second entry for Cost of sales. Each payment reverses the relevant outstanding amount against a named financial account.
+
+The Due document records remaining amount, unreturned quantity and residual historical cost per invoice. Credits first reduce the remaining balance and any excess is booked as an immediate refund. For external work, dispatch reclassifies warehouse inventory as External material. Receipt reverses this for usable units and expenses wasted material. The final issue consumes the full residual cost to avoid cumulative rounding drift.

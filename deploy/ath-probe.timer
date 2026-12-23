@@ -1,0 +1,8 @@
+[Unit]
+Description=Periodic Almadina probe
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+Unit=ath-probe.service
+[Install]
+WantedBy=timers.target

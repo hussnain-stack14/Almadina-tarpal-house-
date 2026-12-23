@@ -1,0 +1,11 @@
+[Unit]
+Description=Almadina incident %i
+[Service]
+Type=oneshot
+User=ath-monitor
+WorkingDirectory=/srv/ath/backend
+EnvironmentFile=/etc/ath/monitor.env
+ExecStart=/usr/bin/node src/monitor.js %i
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict

@@ -1,0 +1,1 @@
+Independent Next App Router and Express processes. Browser requests use same-origin /api proxy. Express validates all writes and checks current MongoDB user permissions. Mongo replica set transactions include audit and inventory records.
