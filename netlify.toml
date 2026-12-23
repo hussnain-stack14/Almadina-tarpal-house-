@@ -6,5 +6,8 @@
 [build.environment]
   NODE_VERSION = "24"
 
+[context.production.environment]
+  API_ORIGIN = "https://almadina-tarpal-api.onrender.com"
+
 [[plugins]]
   package = "@netlify/plugin-nextjs"
