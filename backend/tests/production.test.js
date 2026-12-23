@@ -3,10 +3,17 @@ import {
   checkDatabase,
   checkProduction,
   checkTopology,
+  listenHost,
 } from "../src/production.js";
 import { randomBytes } from "node:crypto";
 import { spawnSync } from "node:child_process";
 const secret = randomBytes(32).toString("hex");
+test("only Render production binds publicly", () => {
+  const production = { NODE_ENV: "production" };
+  expect(listenHost(production)).toBe("127.0.0.1");
+  expect(listenHost({ ...production, RENDER: "true" })).toBe("0.0.0.0");
+  expect(listenHost({ NODE_ENV: "development" })).toBeUndefined();
+});
 const base =
   "mongodb+srv://" +
   ["service", secret].join(":") +

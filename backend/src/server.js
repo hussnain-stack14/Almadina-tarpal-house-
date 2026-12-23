@@ -1,4 +1,4 @@
-import { checkProduction, checkTopology } from "./production.js";
+import { checkProduction, checkTopology, listenHost } from "./production.js";
 import mongoose from "mongoose";
 import { config } from "./config.js";
 import app from "./app.js";
@@ -18,7 +18,7 @@ try {
 }
 const server = app.listen(
   config.PORT,
-  production ? "127.0.0.1" : undefined,
+  listenHost(process.env),
   () => console.log(JSON.stringify({ event: "api_ready", port: config.PORT })),
 );
 

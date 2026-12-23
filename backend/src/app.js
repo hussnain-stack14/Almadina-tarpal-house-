@@ -18,7 +18,8 @@ import { work } from "./work.js";
 import { shop } from "./shop.js";
 const app = express();
 app.disable("x-powered-by");
-if (config.TRUST_LOCAL_PROXY === "true") app.set("trust proxy", "loopback");
+if (process.env.RENDER === "true") app.set("trust proxy", 1);
+else if (config.TRUST_LOCAL_PROXY === "true") app.set("trust proxy", "loopback");
 app.use(helmet());
 app.use((req, res, next) => {
   res.set("Cache-Control", "no-store");

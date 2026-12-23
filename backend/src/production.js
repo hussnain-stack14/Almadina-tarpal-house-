@@ -2,6 +2,11 @@ import mongoose from "mongoose";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 
+export function listenHost(env) {
+  if (env.NODE_ENV !== "production") return undefined;
+  return env.RENDER === "true" ? "0.0.0.0" : "127.0.0.1";
+}
+
 export function checkDatabase(uri) {
   // Parse with the same driver that will open the connection. No network I/O.
   try {
