@@ -21,5 +21,16 @@ jobs:
         working-directory: backend
       - run: npm ci && npm audit --omit=dev --audit-level=high && npm run lint && npm run build && npm run build:qa
         working-directory: frontend
-      - run: npx playwright install --with-deps chromium && npx playwright test -c playwright.audit.mjs && npx playwright test
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - run: npx playwright test -c playwright.audit.mjs
+        working-directory: frontend
+      # Each invocation starts a fresh API with its own per-IP request budget.
+      # Keep catalog tests with the business workflow that creates their product.
+      - name: Browser workflows
+        env:
+          CATALOG_TESTS: '(business|pages|performance|public)\.spec\.js'
+        run: |
+          npx playwright test --grep "$CATALOG_TESTS"
+          npx playwright test --grep-invert "$CATALOG_TESTS"
         working-directory: frontend
